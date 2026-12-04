@@ -35,4 +35,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/chapter4/chapter4.unity
     guid: 5902cd5fd63984e488b0227bbdd336aa
+  - enabled: 1
+    path: Assets/chapter11/chapter11.unity
+    guid: 46077f5dbff73544abc9a0f9ea70ccdc
   m_configObjects: {}
