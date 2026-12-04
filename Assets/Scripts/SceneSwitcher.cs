@@ -17,7 +17,8 @@ public class SceneSwitcher : MonoBehaviour
         "offmesh",
         "paths",
         "chapter3",
-        "chapter4"
+        "chapter4",
+        "chapter11"
     };
 
     private void Start()
